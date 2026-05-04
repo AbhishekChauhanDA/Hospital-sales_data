@@ -1,0 +1,37 @@
+--SELECT * FROM Dim_Patient
+--SELECT * FROM Dim_Doctor
+--SELECT * FROM Dim_Department
+--SELECT * FROM Dim_Diagnosis
+--SELECT * FROM Dim_Treatment
+--SELECT * FROM Dim_PaymentMethod
+--SELECT * FROM PatientVisits_2020_2021
+--SELECT * FROM PatientVisits_2022_2023
+--SELECT * FROM PatientVisits_2024
+--SELECT * FROM PatientVisits_2025
+
+
+
+-- Data Cleaning (Patient Table)
+---- Remove patient rows where FirstName is missing
+---- Standardize FirstName and LastName to proper case and create a new FullName column
+---- Gender values should be either Male or Female
+---- Split CityStateCountry into City, State, and Country columns
+
+
+
+
+-- Data Cleaning (Department Table)
+---- Remove departments where DepartmentCategory is missing
+---- Drop HOD and DepartmentName columns
+---- Use Specialization as DepartmentName column
+
+
+
+
+
+-- Data Cleaning (Patient Visits Table)
+---- Merge all yearly visit tables (2020–2025) into one consolidated PatientVisits table
+
+  -- Optional: add FOREIGN KEYs here if you want to point to clean dimensions later
+
+
